@@ -1,9 +1,5 @@
-<<<<<<< HEAD
-# se411_mylabs
-This repository is for my SE411 lab solutions
-=======
 # SE411 Lab Solutions
-This is my SE411 solution repository
+This is my SE411 Lab solution repository
 
 # Chapters
 
